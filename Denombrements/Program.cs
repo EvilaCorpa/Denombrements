@@ -6,6 +6,10 @@ using System.Threading.Tasks;
 
 namespace Denombrements
 {
+    /// <summary>
+    /// @classe program, l'ensemble du programme ici
+    /// @desc un programme qui propose des onctions de permutation, d'arrangement ou de combinaison.
+    /// </summary>
     class Program
     {
         static void Main(string[] args)
@@ -24,9 +28,11 @@ namespace Denombrements
 
                 if (c == 1)
                 {
-                    Console.Write("nombre total d'éléments à gérer = "); // le nombre d'éléments à gérer
-                    int n = int.Parse(Console.ReadLine()); // saisir le nombre
-                                                           // calcul de r 
+                    // le nombre d'éléments à gérer
+                    Console.Write("nombre total d'éléments à gérer = ");
+                    // saisir le nombre
+                    int n = int.Parse(Console.ReadLine()); 
+                    // calcul de r 
                     long r = 1;
                     for (int k = 1; k <= n; k++)
                         r *= k;
@@ -36,10 +42,15 @@ namespace Denombrements
                 {
                     if (c == 2)
                     {
-                        Console.Write("nombre total d'éléments à gérer = "); // le nombre d'éléments à gérer
-                        int t = int.Parse(Console.ReadLine()); // saisir le nombre
-                        Console.Write("nombre d'éléments dans le sous ensemble = "); // le sous ensemble
-                        int n = int.Parse(Console.ReadLine()); // saisir le nombre
+                        Console.Write("nombre total d'éléments à gérer = "); 
+                        // le nombre d'éléments à gérer
+                        int t = int.Parse(Console.ReadLine()); 
+                        // saisir le nombre
+                        Console.Write("nombre d'éléments dans le sous ensemble = "); 
+                        // le sous ensemble
+                        int n = int.Parse(Console.ReadLine()); 
+                        // saisir le nombre
+                        
                         // calcul de r
                         long r = 1;
                         for (int k = (t - n + 1); k <= t; k++)
@@ -49,10 +60,15 @@ namespace Denombrements
                     }
                     else
                     {
-                        Console.Write("nombre total d'éléments à gérer = "); // le nombre d'éléments à gérer
-                        int t = int.Parse(Console.ReadLine()); // saisir le nombre
-                        Console.Write("nombre d'éléments dans le sous ensemble = "); // le sous ensemble
-                        int n = int.Parse(Console.ReadLine()); // saisir le nombre
+                        Console.Write("nombre total d'éléments à gérer = "); 
+                        // le nombre d'éléments à gérer
+                        int t = int.Parse(Console.ReadLine()); 
+                        // saisir le nombre
+                        Console.Write("nombre d'éléments dans le sous ensemble = "); 
+                        // le sous ensemble
+                        int n = int.Parse(Console.ReadLine()); 
+                        // saisir le nombre
+                        
                         // calcul de r1
                         long r1 = 1;
                         for (int k = (t - n + 1); k <= t; k++)
@@ -62,7 +78,6 @@ namespace Denombrements
                         for (int k = 1; k <= n; k++)
                             r2 *= k;
                         // calcul de r3
-                        //Console.WriteLine("résultat = " + (r1 / r2));
                         Console.WriteLine("C(" + t + "/" + n + ") = " + (r1 / r2));
                     }
                 }
